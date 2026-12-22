@@ -1,0 +1,12 @@
+[server]
+# The approved prototype must only listen on this computer.
+address = "127.0.0.1"
+port = 8501
+
+[theme]
+base = "light"
+primaryColor = "#087F6B"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#193347"
+font = "sans serif"

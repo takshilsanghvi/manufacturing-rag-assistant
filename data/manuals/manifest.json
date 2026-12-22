@@ -1,0 +1,75 @@
+{
+  "purpose": "Reviewed source inventory: all seven documents included; SAF-001 is projected into general plus selected-machine passages.",
+  "documents": [
+    {
+      "filename": "01_plant_safety_and_routing.pdf",
+      "document_id": "SAF-001",
+      "machine_id": null,
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "7ba18ee89bb3acff8d930e4fc9fc837eb06a48f1d0ec9a0e3f6714299aaf015d",
+      "eligible_for_v1": true,
+      "document_type": "safety"
+    },
+    {
+      "filename": "02_mx101_maintenance.pdf",
+      "document_id": "MNT-MX101",
+      "machine_id": "MX-101",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "d2e3ccf9eee6b35ff4cef95839bf1e10363bd382fe8d6625085151576efe6873",
+      "eligible_for_v1": true,
+      "document_type": "maintenance"
+    },
+    {
+      "filename": "03_mx101_quality_standard.pdf",
+      "document_id": "QCS-MX101",
+      "machine_id": "MX-101",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "4ad3b1c3493108230f87a613db3b25d010c595625131be500ce5b9249987d778",
+      "eligible_for_v1": true,
+      "document_type": "quality"
+    },
+    {
+      "filename": "04_pr202_maintenance.pdf",
+      "document_id": "MNT-PR202",
+      "machine_id": "PR-202",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "b404eb181a7a849632011df826a14bc6b053c722644f9efb1509c7cb97bb61f7",
+      "eligible_for_v1": true,
+      "document_type": "maintenance"
+    },
+    {
+      "filename": "05_pr202_quality_standard.pdf",
+      "document_id": "QCS-PR202",
+      "machine_id": "PR-202",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "b5f1d635cc661d3f6d39f52879ee4a20804f18380da1ae93d00d082e2b03997a",
+      "eligible_for_v1": true,
+      "document_type": "quality"
+    },
+    {
+      "filename": "06_pk303_maintenance.pdf",
+      "document_id": "MNT-PK303",
+      "machine_id": "PK-303",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "7edd46739b59a8fe6b89294c79afa36268600330a7083c6e9d78d95a3d4afd75",
+      "eligible_for_v1": true,
+      "document_type": "maintenance"
+    },
+    {
+      "filename": "07_pk303_quality_standard.pdf",
+      "document_id": "QCS-PK303",
+      "machine_id": "PK-303",
+      "version": "1.0",
+      "page_count": 2,
+      "sha256": "00449a9ccf018592031ead21dc35261c804fe198ddaeabdf6a4eb4cd60a4701b",
+      "eligible_for_v1": true,
+      "document_type": "quality"
+    }
+  ]
+}

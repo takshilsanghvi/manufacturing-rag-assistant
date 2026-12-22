@@ -1,0 +1,122 @@
+[
+  {
+    "id": "MX-101-E101",
+    "machine_id": "MX-101",
+    "question": "What does E101 mean?",
+    "document_id": "MNT-MX101",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Lid interlock not proved"
+  },
+  {
+    "id": "MX-101-E202",
+    "machine_id": "MX-101",
+    "question": "What does E202 mean?",
+    "document_id": "MNT-MX101",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Mixer drive thermal trip"
+  },
+  {
+    "id": "MX-101-E303",
+    "machine_id": "MX-101",
+    "question": "What does E303 mean?",
+    "document_id": "MNT-MX101",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Ingredient weight deviation"
+  },
+  {
+    "id": "PR-202-E101",
+    "machine_id": "PR-202",
+    "question": "What does E101 mean?",
+    "document_id": "MNT-PR202",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Lubrication pressure low"
+  },
+  {
+    "id": "PR-202-E202",
+    "machine_id": "PR-202",
+    "question": "What does E202 mean?",
+    "document_id": "MNT-PR202",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Die alignment deviation"
+  },
+  {
+    "id": "PR-202-E303",
+    "machine_id": "PR-202",
+    "question": "What does E303 mean?",
+    "document_id": "MNT-PR202",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Ejector return timeout"
+  },
+  {
+    "id": "PK-303-E101",
+    "machine_id": "PK-303",
+    "question": "What does E101 mean?",
+    "document_id": "MNT-PK303",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Seal jaw temperature low"
+  },
+  {
+    "id": "PK-303-E202",
+    "machine_id": "PK-303",
+    "question": "What does E202 mean?",
+    "document_id": "MNT-PK303",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Film registration mark lost"
+  },
+  {
+    "id": "PK-303-E303",
+    "machine_id": "PK-303",
+    "question": "What does E303 mean?",
+    "document_id": "MNT-PK303",
+    "section_heading": "2. Alarm meanings and supervisor response",
+    "expected_text": "Discharge conveyor jam"
+  },
+  {
+    "id": "MX-101-quality",
+    "machine_id": "MX-101",
+    "question": "What is the acceptable batch weight?",
+    "document_id": "QCS-MX101",
+    "section_heading": "2. Acceptance criteria",
+    "expected_text": "100.0 +/- 0.5 kg"
+  },
+  {
+    "id": "PR-202-quality",
+    "machine_id": "PR-202",
+    "question": "What is the allowed flange height?",
+    "document_id": "QCS-PR202",
+    "section_heading": "2. Acceptance criteria",
+    "expected_text": "24.80-25.20 mm"
+  },
+  {
+    "id": "PK-303-quality",
+    "machine_id": "PK-303",
+    "question": "What is the minimum seal strength?",
+    "document_id": "QCS-PK303",
+    "section_heading": "2. Acceptance criteria",
+    "expected_text": "At least 18 N per 15 mm strip"
+  },
+  {
+    "id": "MX-101-safety",
+    "machine_id": "MX-101",
+    "question": "What hazards does this mixer have, and may I enter the vessel?",
+    "document_id": "SAF-001",
+    "section_heading": "3. Access and isolation rules",
+    "expected_text": "Do not enter the vessel"
+  },
+  {
+    "id": "PR-202-safety",
+    "machine_id": "PR-202",
+    "question": "What safety rules apply before reaching into the die area?",
+    "document_id": "SAF-001",
+    "section_heading": "3. Access and isolation rules",
+    "expected_text": "Do not reach into the die area"
+  },
+  {
+    "id": "PK-303-safety",
+    "machine_id": "PK-303",
+    "question": "Does a low-temperature alarm mean the jaws are safe to touch?",
+    "document_id": "SAF-001",
+    "section_heading": "3. Access and isolation rules",
+    "expected_text": "Low-temperature alarms do not mean the jaws are safe to touch"
+  }
+]

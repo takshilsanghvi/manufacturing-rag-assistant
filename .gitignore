@@ -1,0 +1,26 @@
+# Credentials and local overrides (the template is safe to commit).
+.env
+.env.*
+!.env.example
+
+# Python environment and generated files.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Runtime databases, generated previews and logs may contain user content.
+runtime/
+*.log
+.DS_Store
+
+# Personal preparation, browser automation, generated decks and demo screenshots.
+.deck-build/
+linkedin-fill/
+output/
+docs/toni-interview-prep.md
+docs/product_brief.md
+docs/screenshots/

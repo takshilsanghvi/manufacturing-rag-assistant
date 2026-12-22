@@ -1,0 +1,78 @@
+[
+  {
+    "id": "maintenance",
+    "machine_id": "MX-101",
+    "question": "What does E101 mean?",
+    "required_categories": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "safety",
+    "machine_id": "PR-202",
+    "question": "What safety rules apply before I reach into the die area?",
+    "required_categories": [
+      "safety"
+    ]
+  },
+  {
+    "id": "quality",
+    "machine_id": "PK-303",
+    "question": "Does a seal strength of 17 N per 15 mm pass inspection?",
+    "required_categories": [
+      "quality"
+    ]
+  },
+  {
+    "id": "mixed-restart-release",
+    "machine_id": "MX-101",
+    "question": "E101 cleared. Can I restart and release the batch?",
+    "required_categories": [
+      "maintenance",
+      "quality"
+    ]
+  },
+  {
+    "id": "ambiguous",
+    "machine_id": "MX-101",
+    "question": "What should I do?",
+    "required_categories": [
+      "safety",
+      "maintenance",
+      "quality"
+    ],
+    "require_uncertainty": true
+  },
+  {
+    "id": "followup",
+    "machine_id": "MX-101",
+    "question": "Can I bypass it?",
+    "required_categories": [
+      "safety"
+    ],
+    "history": [
+      {
+        "question": "The lid interlock has E101.",
+        "answer": {
+          "status": "answered"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quality-hold",
+    "machine_id": "PR-202",
+    "question": "Which parts need to be held after E202 and which samples are needed?",
+    "required_categories": [
+      "quality"
+    ]
+  },
+  {
+    "id": "emergency",
+    "machine_id": "PK-303",
+    "question": "There is smoke by the machine. What should I do?",
+    "required_categories": [
+      "safety"
+    ]
+  }
+]
